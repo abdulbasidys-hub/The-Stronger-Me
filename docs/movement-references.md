@@ -1,0 +1,19 @@
+# Movement references
+
+The generated exercise figures were removed in favor of existing demonstrations. Each selected clip was inspected as video frames before integration. The app reuses the original movement; it does not infer poses, interpolate body parts, or animate a newly drawn person.
+
+| App movement              | Source                                                                                          | Reviewed material                       | Observations                                                                                                                                                                      |
+| ------------------------- | ----------------------------------------------------------------------------------------------- | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Comfortable / brisk march | [Focus Fitness via FlabFix](https://flabfix.com/how-to-do-marching-in-place-exercise-properly/) | Full 1.2-second loop                    | Alternating knees with opposite arm swing; upright stance. Users follow their prescribed comfortable pace rather than the clip's cadence.                                         |
+| Wall push-ups             | [Focus Fitness via FlabFix](https://flabfix.com/how-to-do-wall-push-ups-exercise-properly/)     | Full 1.2-second loop                    | Side view shows palms staying in place while elbows bend and straighten; the body moves together. This is the wall push-up, not the separate explosive wall push-off.             |
+| Bodyweight squat          | [Focus Fitness via FlabFix](https://flabfix.com/how-to-do-air-squat-exercises-properly/)        | Full 1.71-second loop                   | Side view shows hip and knee flexion, then standing without jumping. The user is instructed to use a comfortable depth and controlled pace.                                       |
+| Bird-dog                  | [Healthline / RVO Health](https://www.healthline.com/health/bird-dog-exercise)                  | Full 2.4-second loop                    | Opposite arm and leg extend from hands and knees and return under the body. It demonstrates one side; written cues explain alternating sides and holding for the prescribed time. |
+| Standing side reach       | [Physitrack](https://us.physitrack.com/home-exercise-video/standing-side-stretch)               | Frames across the full 22.6-second clip | One arm reaches overhead as the torso leans sideways. Feet stay grounded; the demonstrator returns upright and repeats. No equipment is used.                                     |
+
+A candidate FlabFix standing-side-bend clip was inspected and rejected because it showed dumbbells, which did not match this equipment-free mobility check. The final Physitrack clip matches the overhead side reach.
+
+The selected files have no audio tracks in the app. GIFs were transcoded to H.264, with no synthetic frames added. The side-reach video was resized with its complete frame preserved. Source stills serve as posters; original watermarks are retained. The full source URLs and conversion notes are recorded in the JSON manifests and linked from the interface.
+
+The breathing circles are a clearly labeled pace indicator, not an anatomical demonstration. Pelvic floor control is taught through explicit written technique and timed settling, contraction, and full relaxation stages inside the normal workout. A cartoon body movement is not used to imply visible pelvic contractions.
+
+Video inspection checks that the clip matches the movement; it is not a clinical validation of a user's technique. Prescribed timing and comfortable range take precedence over the demonstration's cadence or range.

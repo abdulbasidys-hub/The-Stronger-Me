@@ -1,0 +1,61 @@
+[
+  {
+    "kind": "march",
+    "title": "Marching in place",
+    "author": "Focus Fitness / FlabFix",
+    "page": "https://flabfix.com/how-to-do-marching-in-place-exercise-properly/",
+    "url": "https://flabfix.com/wp-content/uploads/2019/06/Marching-in-Place.gif",
+    "video": "/media/exercises/march.mp4",
+    "poster": "/media/exercises/march.jpg",
+    "sourceFrames": 40,
+    "durationSeconds": 1.2,
+    "changes": "Silent GIF converted to H.264 MP4; original movement, full frame, watermark, and timing preserved. Poster is a still source frame."
+  },
+  {
+    "kind": "pushup",
+    "title": "Wall push-ups",
+    "author": "Focus Fitness / FlabFix",
+    "page": "https://flabfix.com/how-to-do-wall-push-ups-exercise-properly/",
+    "url": "https://flabfix.com/wp-content/uploads/2019/02/Wall-Push-Ups.gif",
+    "video": "/media/exercises/pushup.mp4",
+    "poster": "/media/exercises/pushup.jpg",
+    "sourceFrames": 40,
+    "durationSeconds": 1.2,
+    "changes": "Silent GIF converted to H.264 MP4; original movement, full frame, watermark, and timing preserved. Poster is a still source frame."
+  },
+  {
+    "kind": "squat",
+    "title": "Air squat",
+    "author": "Focus Fitness / FlabFix",
+    "page": "https://flabfix.com/how-to-do-air-squat-exercises-properly/",
+    "url": "https://flabfix.com/wp-content/uploads/2019/08/Air-Squat.gif",
+    "video": "/media/exercises/squat.mp4",
+    "poster": "/media/exercises/squat.jpg",
+    "sourceFrames": 57,
+    "durationSeconds": 1.71,
+    "changes": "Silent GIF converted to H.264 MP4; original movement, full frame, watermark, and timing preserved. Poster is a still source frame."
+  },
+  {
+    "kind": "stretch",
+    "title": "Standing side stretch",
+    "author": "Physitrack",
+    "page": "https://us.physitrack.com/home-exercise-video/standing-side-stretch",
+    "url": "https://media.physitrack.com/exercises/5d088e7d-92ac-4386-865b-05183c92484e/en/video_1280x720.mp4",
+    "format": "mp4",
+    "video": "/media/exercises/stretch.mp4",
+    "poster": "/media/exercises/stretch.jpg",
+    "changes": "Video resized to 640px and audio omitted; original full frame and movement preserved. Poster is a still source frame."
+  },
+  {
+    "kind": "bird",
+    "title": "Bird-dog",
+    "author": "Healthline / RVO Health",
+    "page": "https://www.healthline.com/health/bird-dog-exercise",
+    "url": "https://media.post.rvohealth.io/wp-content/uploads/2022/02/bird-dog-exercise.gif",
+    "video": "/media/exercises/bird.mp4",
+    "poster": "/media/exercises/bird.jpg",
+    "sourceFrames": 8,
+    "durationSeconds": 2.4,
+    "changes": "Silent GIF converted to H.264 MP4; original movement, full frame, watermark, and timing preserved. Poster is a still source frame."
+  }
+]
